@@ -2,7 +2,7 @@ Sony Portables utilize many different chips depending on the model. The largest 
 
 ## Comparison Chart
 
-| Device              | CORE                | HEADPHONE AMP    | MIC AMP / INPUT A2D | EEPROM      | POWER AMP    | RF AMP        | RTC         | MOTOR DRIVER | REC DRIVER    | BATTERY CHARGER |
+| Device&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;              | CORE                | HEADPHONE AMP    | MIC AMP / INPUT A2D | EEPROM      | POWER AMP    | RF AMP        | RTC         | MOTOR DRIVER | REC DRIVER    | BATTERY CHARGER |
 |---------------------|---------------------|------------------|---------------------|-------------|--------------|---------------|-------------|--------------|---------------|-----------------|
 | MZ-N10              | CXD2678-202GA       | AN17020A-VB      | AK5356VN-L          | AK6510CL-L  | SC901580EPR2 | SN761058ZQLR  | R2061K01-E2 | SC111258EPR2 | SC901581EPR2  | SC901582EPR2    |
 | MZ-N910             | CXD2680-207GA       | AN17020A-VB      | AK5356VN-L          | AK6510CL-L  | SC901580EPR2 | SN761058AZQLR |             | SC111258EPR2 | XPC18A22AEPR2 | SC901582EPR2    |
@@ -13,7 +13,7 @@ Sony Portables utilize many different chips depending on the model. The largest 
 | MZ-N510             | CXD2680GA (CXD2676) | TA2131FL (EL)    | AK5354VT-E2         | AK6417AL-L  | SC901580EPR2 | SN761058AZQLR |             | SC111258EPR2 | XPC18A22AEPR2 | SC901582EPR2    |
 | MZ-N520             | CXD2680-207GA       | TA2131FL (EL)    | AK5354VT-E2         | AK6417AL-L  | SC901591EPR2 | SN761058AZQLR |             | SC111290EPR2 | SC111292EPR2  | SC901582EPR2    |
 | MZ-NE410            | CXD2680GA (CXD2676) | NJM2776RB2 (TE2) |                     | AK6417AL-L  | SC901580EPR2 | SN761058ZQLR  |             | SC111258EPR2 | XPC18A22AEPR2 |                 |
-| MZ-N420D / MZ-DN430 | CXD2680-207GA       | NJM2776RB2A(TE2) |                     | AK6417AL-L  | SC901591EPR2 | SN761058AZQLR |             | SC111290EPR2 | SC111292EPR2  |                 |
+| MZ-N420D, MZ-DN430 | CXD2680-207GA       | NJM2776RB2A(TE2) |                     | AK6417AL-L  | SC901591EPR2 | SN761058AZQLR |             | SC111290EPR2 | SC111292EPR2  |                 |
 | MZ-NE810            | CXD2680-207GA       | SC582            |                     | ..          | SC901580EPR2 | SN761058AZQLR |             | SC111258EPR2 | XPC18A22AEPR2 |                 |
 | AM-NX1              | CXD2680-207GA       | AN17020A-VB      |                     | AK6510CL-L  | SC901580EPR2 | SN761058AZQLR |             | SC111258EPR2 | XPC18A22AEPR2 | SC901582        |
 | MZ-B10              | CXD2680-207GA       | TA2131FL         | AK5356VN-L          | AK6480AM-E2 | SC901580EPR2 | SN761058AZQLR |             | SC111258EPR2 | XPC18A22AEPR2 |                 |
