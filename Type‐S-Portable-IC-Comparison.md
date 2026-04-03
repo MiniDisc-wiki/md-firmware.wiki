@@ -6,7 +6,7 @@ Sony Portables utilize many different chips depending on the model. The largest 
 |---------------------|---------------------|------------------|---------------------|-------------|--------------|---------------|-------------|--------------|---------------|-----------------|
 | MZ-N10              | CXD2678-202GA       | AN17020A-VB      | AK5356VN-L          | AK6510CL-L  | SC901580EPR2 | SN761058ZQLR  | R2061K01-E2 | SC111258EPR2 | SC901581EPR2  | SC901582EPR2    |
 | MZ-N910             | CXD2680-207GA       | AN17020A-VB      | AK5356VN-L          | AK6510CL-L  | SC901580EPR2 | SN761058AZQLR |             | SC111258EPR2 | XPC18A22AEPR2 | SC901582EPR2    |
-| MZ-N920             | CXD2680-?           | SC582            | AK5356              | AK6510CL-L  | SC901580EPR2 | SN761058AZQLR |             | SC111258EPR2 | XPC18A22AEPR2 | SC901582EPR2    |
+| MZ-N920             | CXD2680-?           | NJU8713V-TE2     | AK5356              | AK6510CL-L  | SC901580EPR2 | SN761058AZQLR |             | SC111258EPR2 | XPC18A22AEPR2 | SC901582EPR2    |
 | MZ-NF810            | CXD2680-203GA       | TA2131FL         | AK5356              | AK6510CL-L  | SC901580EPR2 | SN761058ZQLR  |             | SC111258EPR2 | XPC18A22AEPR2 | SC901582EPR2    |
 | MZ-N710             | CXD2680-207GA       | TA2131FL         | AK5356              | AK6510CL-L  | SC901580EPR2 | SN761058ZQLR  |             | SC111258EPR2 | XPC18A22AEPR2 | SC901582EPR2    |
 | MZ-NF610            | CXD2680GA (CXD2676) | TA2131FL (EL)    | AK5354VT-E2         | AK6417AL-L  | SC901580EPR2 | SN761058AZQLR |             | SC111258EPR2 | XPC18A22AEPR2 | SC901582EPR2    |
@@ -14,7 +14,7 @@ Sony Portables utilize many different chips depending on the model. The largest 
 | MZ-N520             | CXD2680-207GA       | TA2131FL (EL)    | AK5354VT-E2         | AK6417AL-L  | SC901591EPR2 | SN761058AZQLR |             | SC111290EPR2 | SC111292EPR2  | SC901582EPR2    |
 | MZ-NE410            | CXD2680GA (CXD2676) | NJM2776RB2 (TE2) |                     | AK6417AL-L  | SC901580EPR2 | SN761058ZQLR  |             | SC111258EPR2 | XPC18A22AEPR2 |                 |
 | MZ-N420D, MZ-DN430 | CXD2680-207GA       | NJM2776RB2A(TE2) |                     | AK6417AL-L  | SC901591EPR2 | SN761058AZQLR |             | SC111290EPR2 | SC111292EPR2  |                 |
-| MZ-NE810            | CXD2680-207GA       | SC582            |                     | ..          | SC901580EPR2 | SN761058AZQLR |             | SC111258EPR2 | XPC18A22AEPR2 |                 |
+| MZ-NE810            | CXD2680-207GA       | NJU8713V-TE2  |                     | ..          | SC901580EPR2 | SN761058AZQLR |             | SC111258EPR2 | XPC18A22AEPR2 |                 |
 | AM-NX1              | CXD2680-207GA       | AN17020A-VB      |                     | AK6510CL-L  | SC901580EPR2 | SN761058AZQLR |             | SC111258EPR2 | XPC18A22AEPR2 | SC901582        |
 | MZ-B10              | CXD2680-207GA       | TA2131FL         | AK5356VN-L          | AK6480AM-E2 | SC901580EPR2 | SN761058AZQLR |             | SC111258EPR2 | XPC18A22AEPR2 |                 |
 | AM-NX9              | CXD2680-207GA       | TA2131FL         |                     | AK6417AL-L  | SC901580EPR2 | SN761058AZQLR |             | SC111258EPR2 | XPC18A22AEPR2 |                 |
@@ -26,7 +26,7 @@ Sony Portables utilize many different chips depending on the model. The largest 
 | Panasonic AN17020A   | Has line out. |
 | Toshiba TA2131FL     | No line out.  |
 | Nisshinbo NJM2776RB2 | Cheapest version, simple, lower quality. |
-| Motorola SC582       | Digital AMP, produced for Sony?          |
+| JRC NJU8713V-TE2     | Digital AMP, produced for Sony?          |
 
 | Input Amp     | Notes |
 |---------------|-------|
